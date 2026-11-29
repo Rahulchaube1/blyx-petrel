@@ -6,6 +6,9 @@ Admit an immediate charge or report the wait a request can afford. This Blyx wor
 
 Charging a delayed request immediately can remove capacity from unrelated work. Return the wait separately from the updated balance. [IETF RFC 2697, token buckets](https://www.rfc-editor.org/rfc/rfc2697)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-petrel](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-petrel.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-petrel)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-petrel** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-petrel-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/petrel#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-petrel-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-petrel-starter-0.1.0.zip)

@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(petrel_batch_header());
+    println!(petrel_batch_record("2.0\t10.0\t2.0\t1.0\t8.0\t2.0"));
+    println!(petrel_batch_record("2.0\t10.0\t2.0\t4.0\t8.0\t0.0"));
+}

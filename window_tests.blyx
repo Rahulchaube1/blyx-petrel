@@ -19,4 +19,12 @@ fn main() {
     if args_len(petrel_bind_columns("trace_id")) != 0 { process_exit(4); }
     if at(petrel_bound_record(binding, "too short"), 0) != -1.0 { process_exit(5); }
     if at(petrel_bound_record(args_new(), ""), 0) != -1.0 { process_exit(6); }
+
+    let exported = petrel_bind_columns("﻿tokens\tcapacity\trate\telapsed\tcost\tdeadline");
+    let clean = petrel_bind_columns("tokens\tcapacity\trate\telapsed\tcost\tdeadline");
+    if args_len(exported) == 0 || args_join(exported, "|") != args_join(clean, "|") { process_exit(41); }
+    let marked_row = petrel_bound_record(exported, "2.0\t10.0\t2.0\t1.0\t8.0\t2.0");
+    if len(marked_row) == 0 || at(marked_row, 0) != 0.0 { process_exit(42); }
+    if args_len(petrel_bind_columns("tokens\t﻿capacity\trate\telapsed\tcost\tdeadline")) != 0 { process_exit(43); }
+    if args_len(petrel_bind_columns("﻿﻿tokens\tcapacity\trate\telapsed\tcost\tdeadline")) != 0 { process_exit(44); }
 }
